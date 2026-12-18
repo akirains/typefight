@@ -1,6 +1,6 @@
 import sys, pygame, math, ast
-from config import *
-from sprites import *
+from typefight.src.config import *
+from typefight.src.sprites import *
 
 class Game:
 	def __init__(self):
